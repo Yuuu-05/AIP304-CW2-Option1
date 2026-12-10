@@ -1,0 +1,7 @@
+panel,case,image_id,actual,baseline,prediction,score,runner_up,second_score,linked_test
+A,Both correct,zucchini_bacterial_wilt_Bing_0012.jpg,zucchini bacterial wilt,zucchini bacterial wilt,zucchini bacterial wilt,0.9865805537807254,zucchini yellow mosaic virus,0.00935691613108965,False
+B,Corrected,wheat_stem_rust_Bing_0011.jpg,wheat stem rust,citrus canker,wheat stem rust,0.8065636056627565,wheat septoria blotch,0.14191539520159005,False
+C,Both wrong,wheat_leaf_rust_Google_0328.jpg,wheat leaf rust,wheat stripe rust,wheat stem rust,0.6817066258847321,corn rust,0.11462704896314538,False
+D,Frequent confusion,wheat_bacterial_leaf_streak_(black_chaff)_Bing_0009.jpg,wheat bacterial leaf streak (black chaff),corn gray leaf spot,wheat septoria blotch,0.7532827708554306,corn gray leaf spot,0.19905658442319193,False
+E,Highest-scoring error,wheat_septoria_blotch_Baidu_0123.jpg,wheat septoria blotch,wheat stripe rust,wheat stripe rust,0.9918235628321453,wheat bacterial leaf streak (black chaff),0.003604067418163871,False
+F,Regressed,banana_bunchy_top_Baidu_0056.jpg,banana bunchy top,banana bunchy top,banana panama disease,0.6495615079221476,banana black leaf streak,0.16825726658450052,False

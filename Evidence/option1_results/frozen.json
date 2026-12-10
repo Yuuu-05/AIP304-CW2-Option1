@@ -1,0 +1,2168 @@
+{
+  "arms": {
+    "A": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "B": {
+      "aug": "none",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 1,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "C": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "F": {
+      "aug": "none",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "H": {
+      "aug": "horizontal",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "M": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.2,
+      "mix_p": 0.5,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "P": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.3,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "W": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": true
+    }
+  },
+  "calibration": {
+    "applied": true,
+    "cross_fitted": {
+      "brier": 0.2479560273423605,
+      "ece": 0.03900937222716305,
+      "high_errors": 10,
+      "nll": 0.5829982885391805
+    },
+    "raw": {
+      "brier": 0.2477063701614975,
+      "ece": 0.0681362725103395,
+      "high_errors": 18,
+      "nll": 0.5978416667916034
+    },
+    "temperature": 1.2171523694608453
+  },
+  "checkpoints": {
+    "A_123_base": "d30fc3337321b24389a9b7a41ff0195799fe57475e14485da97c9a58b4f41d6d",
+    "A_2026_base": "6a80d6ac4316dbabde0f1e4c6041b2647b9e1fcb83b38af794989061da3ecf5c",
+    "A_42_base": "c76bb9b43c6570067364c6c01509ce34f21ef2e5b6a6029ba50280a4e6602309",
+    "B_123_base": "e0e54adba895ac5ad41e64ab98a977fc5e70fa88ae0fb307d4a2ce2d14eab081",
+    "B_2026_base": "73af04f55e9af065c89d1c6249e6893415a730bed1e79cd21702626a4a632482",
+    "B_42_base": "fe927da8e4169c3c3d2052d28c33b9bd4b6ae4fe074a5d0b73573c3fd4e6b851",
+    "C_123_base": "c6f7c78e13c855cbd4586222ee55ff5b82b9ce0b65f03d4ef70c174d1ce66b50",
+    "C_123_dual": "2efdcafdf8038f8ebce86312f84fd5cd11ae4a1fdcb50ff7b00923ce72e42feb",
+    "C_2026_base": "2a4f492a95d72e2bbb31064cb62afb7427a4b404dc35ebd6c2458b9bc9da8194",
+    "C_2026_dual": "68f1ddb00238a1c8f7a5cc79abdb6a78b9c5de0fa6abb82c73ca0710699e2f7e",
+    "C_42_base": "acfb465a1f74b742ae07722e9cb8128cd63e8a7a367db24d577bef0de33959a0",
+    "C_42_dual": "3f2f95b101ea6167f557b5c23b1da772636e85c4b16349fd2068fb06b156b86b",
+    "F_123_base": "cb3b89bb75e492ae01ec90feb34f6dd00ce94e3c7b99b9dd06a58a71432f7174",
+    "F_2026_base": "a70035350445473dfcfebac44f4b4b49eebed056a665bfb487963db2ba4c6606",
+    "F_42_base": "36ab5e82a404475ed73a6207e013e1faedb1ba76aeba39d97cf2d6f86fbd30cd",
+    "H_123_base": "014d2ef5bb44a7322fb0139dbd5eae6b4a4dc7aed27e66c442cdca2d34773ef2",
+    "H_123_dual": "90105b92d5e21d9ab1adc0167baf885efb1d73187134893ca2d343cb4da1632c",
+    "H_2026_base": "30af6505c79fcad1016238edb6933dfacb1e2ae21f31320026389398bc7f646f",
+    "H_2026_dual": "2fd1115c8478c3a2b073b51f3eef04122dce419120e80049606128acda49a911",
+    "H_42_base": "2ba6df6a2ac8a9eeb775e9f42602c7640db5116baef0ee577b7c82d13202cc23",
+    "H_42_dual": "6cc6e1307cccdd6fb8a15e0a1812b1e03dac10c016a6752b10a86b4ea7a828c5",
+    "M_123_base": "382e4eb95caddb020b134081956123f8dff5069bd9b59b8f44051397d9e009ab",
+    "M_123_dual": "00915eb4a39fa247b0dff8a2261f591a8ca3b8d0875addff0fdf76c3f8ff65fa",
+    "M_2026_base": "8419d9b32c3d74e4c884a4487298591831c2cee69e84f2cb19eac35a6d930a1e",
+    "M_2026_dual": "3c4fa091512fdb76ede073f5afd7b48e40fcfce170755cce7402d7d36e4a9b4a",
+    "M_42_base": "c9fe06c21089e6751ddb1276f88a5fccbb43d63ca241c659966a425c2a99edff",
+    "M_42_dual": "74bb711d8e7d82bc55c9cde5d3b2f98c558ae574c97472af336d140a976775a0",
+    "P_123_base": "aacd61a23d963dd7dcdfd9168d13fd3d15f6d9cd4125cee04d2b31b34874fc7c",
+    "P_123_dual": "6313dc5317e704906163bfbd073ba3a6cd0e8c4f554eded99310d7f69e4ec166",
+    "P_2026_base": "7657617fc83609ec69f3f793c3ac192438311df53730260825ad213e366a2ce4",
+    "P_2026_dual": "cbca1b47373a09f2d8a62535f32ef1909302f3e99fb364cba56c95663ce82ecc",
+    "P_42_base": "354162fc36da2426d2c6eefe54d4a64089026419ef3e4c51ddf6c50a41efefd4",
+    "P_42_dual": "94986d45f86e245d86bf108575ed9f8478a834df1fdbb647a5731efcbf453248",
+    "W_123_base": "97d170193c72ba2a5bc4dec20bddc440557c0b0183bb4586c8eb3c970f6525e0",
+    "W_2026_base": "acfb42a5f90f9ce6b06ba04e2a9aab3ed12df376e618ad98abda4491df5ee425",
+    "W_42_base": "50c9f6930ce5b26bc4878fff17b12eefbd5b9631557e6c5bccf15452aacc6102"
+  },
+  "files": {
+    "calibration.json": "dc64bbe1c56fd52cc0ebe8e1ee86f63f86b45958655303f75c9efea6431ee021",
+    "class_counts.csv": "10a1392ace102ea7dcf307a6beb356a7a4607a04d82fd021d6c124d4daa87c53",
+    "generalisation.csv": "7411783c428bd1d83316deb5964a3cdeb1eb6da73c8860af18aadffe343f4458",
+    "late_training.csv": "848b92db72187f2c38f87b0c427f66e83a9f0b245ee7b2a916b09263abf56daf",
+    "manifest.csv": "9a81052c93f5c11e8b62c44fc494eae85d0d2b4301c2fa328c122d943dfe09aa",
+    "plan.json": "bdf9ca4c57e6bee088d732400b87024e52538e1016962e838c33fb4ad5e5c7bb",
+    "recovery.json": "fa186591004d28da58d9a0848df8d8389743e1cc212954ecd519fe3b50b948a8",
+    "regularisation.csv": "1a74eea97c21cf1fb31454430d77ee8249493595b397c1e8c97f3bf1905fca06",
+    "regularisation_summary.csv": "c5a903a1e6180e9420c047c7f4ca7136ae218b98e44d26ee27b072f8c72b151a",
+    "runs/A_123_history.csv": "43b498160d50d9576e3d5e09c9f1983d4c3a028b562f18331a8cde02b11d98b9",
+    "runs/A_2026_history.csv": "a35f34933b802eb7b2a43a50cf4fc4c2814bc331e9aa3794ef6a60a2da4ddd73",
+    "runs/A_42_history.csv": "46f1c2aa673818b5bdb9ef7c91b42707c484c4aeefb26fec1c84d478f7cc783b",
+    "runs/B_123_history.csv": "ea63e2646bfe373f934339ddd8fdbec45e47e1bb0a42d1be72e5d1833c704f68",
+    "runs/B_2026_history.csv": "618da2757ed08488ab17a2602d802210e819d96f13707422466c547aa2e789fa",
+    "runs/B_42_history.csv": "c2427b576b77f730c82a19bb9580dc382b144949c87e3cb28f0626b42a639033",
+    "runs/C_123_history.csv": "6749f84bb1eef91120993bcffb628e94070e97a66b3072d75489627d70323ce9",
+    "runs/C_2026_history.csv": "96792cd2e3052553e69efb713032c146c79a226cd8f99bcd11631a00b4237326",
+    "runs/C_42_history.csv": "f886f823ee9049b7f7768922aa45ff293228b6c353f9b55219ec6943f56c87bf",
+    "runs/F_123_history.csv": "077069bec345da247c60ca8bd5faf0ca787a2e020530089d0a289c3cf01c4532",
+    "runs/F_2026_history.csv": "d6a5e8ac4d9d50e6b484586934e6044d836070d30bcd70b8c3015ab367ddd0ff",
+    "runs/F_42_history.csv": "5363463f2f1c9ef2cf76ff7fdb8fc391ff66aebc878578a3cb1cc63053c375a4",
+    "runs/H_123_history.csv": "c906e49b4ebb88e6ba381db1ec7f8f42c842c3eef3971a7eee8c63e7d3cbe59d",
+    "runs/H_2026_history.csv": "ed64e656b79ecf50f98e416c21b214f574f92a2c56056800744e26399bb2ddb1",
+    "runs/H_42_history.csv": "9b206dd6a37acbde2065d692791df4a40364e1383b418101b12cc4d9c3f8a732",
+    "runs/M_123_history.csv": "d7739399d1fac21afa2c17ade5f024fc79c81d4285849e10ce68df69f2976c96",
+    "runs/M_2026_history.csv": "ada315ec8198420464475d09bb6c817e721bc1165a98e9a2dde2c6c332503bb0",
+    "runs/M_42_history.csv": "f5aabeef877a8235f4a07e8e5f7dccc5a6b1efdc1c56f80bd02b684557339206",
+    "runs/P_123_history.csv": "b71c3bcb07d5a7b562afa2f2a0a36186f9abc18c789f508fd6f59d2fdde754e4",
+    "runs/P_2026_history.csv": "30ec9a32e8a8f3f88cd9f52c240c98b421f1d2e3d291c658f6af48d243397f50",
+    "runs/P_42_history.csv": "31add420a65e6f503bcd016aa74361605bb62a6945bfffc332f54216744610cd",
+    "runs/W_123_history.csv": "bb99a4b175122d94589a17fd90c094ee961f75595b4299f47529a329b0dfec7e",
+    "runs/W_2026_history.csv": "b3fcbd3d5f466e7332d3800998266393de9ab6e76ed40596f3ad513272f8bb32",
+    "runs/W_42_history.csv": "b4885186f95e8fa78aedd0bf3022a77d29b0a1cdce5dfeb736ccf8997ee77b3c",
+    "selected_generalisation.csv": "1343f784c9ce2a70d434002d41718f892f0e5f60ca286197812b7af827c02582",
+    "selected_train_predictions.csv": "c95c3bcca90f909bf6a60993854be249b88117f83636fa5414cf03e9d6d016a9",
+    "similar_pairs.csv": "99f07103904bd04ba63544e6a6e177a692be9292930f4ac0918b72512f0ba631",
+    "temperature_folds.csv": "77e614db85f8e2aa2d97a92870c3f7dc9df7ca7a9861ca10a435363e7f13dc49",
+    "training.csv": "33c7caa03f40b52888474055c27048ce6f7ba0917f487ae92ff40a2adef9610f",
+    "training_diagnostics.csv": "ee7ec3caa97e959512e78b681517d3213c1535788c2040036b34674a7cb66aa0",
+    "validation/A_123_predictions.csv": "055b724289ef7b3b460fa20701e1e7b7cbc3c3419ec9d1d5536b8a89c4639ca5",
+    "validation/A_2026_predictions.csv": "08189b7cf223c7ca4d65f3d7b6482632439f45c26ae242fbe2278d14f8d7c69b",
+    "validation/A_42_predictions.csv": "349f74107710656150cd7c1b4a0324dfa7d5b81392c2e8af7db2016f9389dd34",
+    "validation/A_mean_predictions.csv": "afc130c0d355b22ea538a90c62d1761b7cc5d9a5dc82472795a2de5765e06185",
+    "validation/AplusC_123_predictions.csv": "9bfe19347ab4e143a2ccccf83ffee56b671bbc7641e40680cca8f6db6927cf06",
+    "validation/AplusC_2026_predictions.csv": "5637e986f822cecc3e6ba72933e0677468e31d3f7a521c77c42c215eb28e52f0",
+    "validation/AplusC_42_predictions.csv": "c1530881cc69fa34039f361bec0dc002c0d5384a8b62f7172a85ae33976db0f5",
+    "validation/AplusH_123_predictions.csv": "4e733cb9a301fbd6f61a6d1cae8bd4c9b62025e2778ec3b805dd625b43a2d6b1",
+    "validation/AplusH_2026_predictions.csv": "4bcbfea7a9bff3923bee81554e6dcd366af3b1bb67f6241096d18f993f2e5f0d",
+    "validation/AplusH_42_predictions.csv": "fc23f0f4b6f930c18016c8311102a512fdcb7277998aafd05e04c7717d68791e",
+    "validation/AplusM_123_predictions.csv": "b01fd104fe36b4bde8657cd20624521bdbaa8352ca82f2f466fdcb76b4c9e199",
+    "validation/AplusM_2026_predictions.csv": "7d59517d50bdd83d47032a2cb3d8a23a09d8965d472b2caa17ece005b0bfc5a9",
+    "validation/AplusM_42_predictions.csv": "eb42c1d9fa75c9d8838b329ce72af3f78785da38c6e9cd66d5689e223406c067",
+    "validation/AplusP_123_predictions.csv": "221cfe02eeee396f563a7cb3753ffa43e0d91d2eb52fe58ff889ad028f1cc051",
+    "validation/AplusP_2026_predictions.csv": "06febdcdb81c5c452ddedbb9cb095a2f55210986b06f3afa1e5a13307eb39699",
+    "validation/AplusP_42_predictions.csv": "783527741f5ad1e67e827dd4ff27707f87410df38fb1b13c7fccbc7683239656",
+    "validation/B_123_predictions.csv": "ed83241cf9a61d46faa538eb97b03c02259e717f80ebc877f0320db3007094de",
+    "validation/B_2026_predictions.csv": "04463b18d5fa844f4d43485a4b8be9e9fc3566913eb91d99dc57bf9c85979f75",
+    "validation/B_42_predictions.csv": "ab814f225d84846da84900b7f10949ac0f1a294e8dbb7a269ca552c375e3b7fb",
+    "validation/B_mean_predictions.csv": "bf6fbdb63a9e31f0245aaa9f09e828052e397baade1d208aec6c1c8765925f84",
+    "validation/C_123_predictions.csv": "e038ffdb9b52fddfec070526cf7f5074d4db1566643c73a70fd1b7c8d89a1e51",
+    "validation/C_2026_predictions.csv": "07d3c00b6a391dd4c1eddbc4da07df7c8fea249f6bfdba45782609ffc25e33f3",
+    "validation/C_42_predictions.csv": "9161ad397497b109e65802b15046fb2c16bb29cf4c41fa1f909582b8a4622bf7",
+    "validation/C_dual_123_predictions.csv": "46206db8cbbc9c504a7bcc6fb81fecf666be765c5dda0136dc5dbce7aabdfe1e",
+    "validation/C_dual_2026_predictions.csv": "94cee07f1ed907bce992a0ffb98491c5631a996b5e9d995fb52ef84b55e9b3e4",
+    "validation/C_dual_42_predictions.csv": "a4dffb0930572284c86249e55257a2d32687e4bde539b140c2d9ae65073d4707",
+    "validation/C_dual_mean_predictions.csv": "573bf617723867f0b819e9b5a2b78bed51516e885e3a4ea1bf6f4cff1fc1b144",
+    "validation/C_large_123_predictions.csv": "9ef090dbcde3a36c5dfe360dc38ad959a2f853f90d505a1b126c16dc7a7af79b",
+    "validation/C_large_2026_predictions.csv": "c4d625c982a808bd3bcc31a5794fae0c851e7e84ff00a529805b6f560e5f6c5d",
+    "validation/C_large_42_predictions.csv": "f74afdd9a08c549f39e71e212bb0b1d2603e69320c6f2b7ee58f213223d4c968",
+    "validation/C_large_mean_predictions.csv": "adf095530ccc78f667b65260b2647fc102c381bccba2260e69544a56216f9344",
+    "validation/C_legacy_123_predictions.csv": "4bb2f7fd53c510fa0fef950335809f5b548d1506bd942be09736a53a16b42ebd",
+    "validation/C_legacy_2026_predictions.csv": "5e8b5d42d027d128a81f4a00a18f10f98e5da59c2a0c933f0ca3f92bdd1e8b8c",
+    "validation/C_legacy_42_predictions.csv": "4e762511847f8b4f8f14d4b20639f20eef7bdaf16be64c4b93aa94d7e3b3398d",
+    "validation/C_legacy_mean_predictions.csv": "aa98e1189ecd5aa2000d8b2881fe97208983482172294a26f035e11e48fa2348",
+    "validation/C_mean_predictions.csv": "2f433fe706f473cd1c970e0b3483147ce1bc839d2eb1f9c2846e38dc024d793e",
+    "validation/CplusH_123_predictions.csv": "a1473d4e328e009928dd89e036753406af973bdb81f856001c9bcb06b989b769",
+    "validation/CplusH_2026_predictions.csv": "c079cf6e9c7c79e43830b7cd2d693888d3b485b37db8255f619421e6047752da",
+    "validation/CplusH_42_predictions.csv": "6b1c0783905ac578215be844b789aefe8d633d3ed5989adff49309d42e1a546b",
+    "validation/CplusM_123_predictions.csv": "3ea48890ad004196878131d2b4abcc75d0018a8641aaab6074d8ce22b56551d3",
+    "validation/CplusM_2026_predictions.csv": "c479d9f97654b20aa437d631fe50da13192d0f4eb3f6ed1a719dc3a0550254c2",
+    "validation/CplusM_42_predictions.csv": "2713a70f60bba4b7b26aa0e87cbf5071f366e383d9b30eb4747e11c580f1fb42",
+    "validation/CplusP_123_predictions.csv": "0d81b2bf3c770e13b139e02df707c8e050a2d0e46895ba4b5b67d67782a2df7c",
+    "validation/CplusP_2026_predictions.csv": "dc644078e784a5c51d4639a26f64c3590c4d9ed102aaaf7016ca5aefe545d05d",
+    "validation/CplusP_42_predictions.csv": "34758c579615b852177b4093abbaf15f00cd5fb928b81b226e55725f8025855c",
+    "validation/F_123_predictions.csv": "359c8e5ca68905c16f249eaaf3674407e661c824e2bd1d97852157cfd18cbabe",
+    "validation/F_2026_predictions.csv": "98acd482ff9c9128eb48a7c4d4df26e7ca22d50654dd352a56f515731fa0e14a",
+    "validation/F_42_predictions.csv": "1a4b7c1e7f5013315a3a5f3ab43c1cb9fbd8f58a53c6bc4be003806f00b429be",
+    "validation/F_mean_predictions.csv": "1b3661265ca7105092a21b28180c0a6d28a0d16d689f337b44cdb54357b2fd55",
+    "validation/H_123_predictions.csv": "0dcaf2ce03e5d0fa25387b015f5eec47926c6d361b105cdc3f298e179656b3a5",
+    "validation/H_2026_predictions.csv": "b728398dce23f41a540de41e5b0c5c4cf8a6c0750de4c4316fbaf569ca0c1f6f",
+    "validation/H_42_predictions.csv": "632fd4c341d25c70210a829189cb9daef4a87061b5ce50c5e438e2d5b752b78c",
+    "validation/H_dual_123_predictions.csv": "5858ef6e6765f0d120d26460e1245d05ee874637c7d68d9968e2e8342abe9609",
+    "validation/H_dual_2026_predictions.csv": "d67be3e0d196a5a77b522fa0e297c98a217e4a1e0e6343a64e1d1665494975d7",
+    "validation/H_dual_42_predictions.csv": "22b162ee271a4e7ea588391a6101cdf26f9a8c977090b09080dacfa136fe900e",
+    "validation/H_dual_mean_predictions.csv": "90537332a5e36a72b297670479b37c2effeb3ae0181dd1f31e48e2c200c3272c",
+    "validation/H_large_123_predictions.csv": "b8348bd0c3bd63544db940c4ceeb0845ab06cb762d2ef81362053cfb592e473c",
+    "validation/H_large_2026_predictions.csv": "a5ac5c752fa1c6471e5f7677f4ce514ad27c4d20c7071533f5631f0ed6598ce0",
+    "validation/H_large_42_predictions.csv": "45c7cde7e10eca10559da90a090881f691813337ced5d5abc19d857f7d8004f2",
+    "validation/H_large_mean_predictions.csv": "3535f960017643b8f09b549d0dabd04e236e68d1433bd0529b0d081b51eab73b",
+    "validation/H_legacy_123_predictions.csv": "46bbde8331973fa6f4403e976776924edf3d8a2a751cd6c56bd2bea3d420bb53",
+    "validation/H_legacy_2026_predictions.csv": "65f916fda4bd7042aea990fce04fa55221a0619fc0b48747fd2860086c00949d",
+    "validation/H_legacy_42_predictions.csv": "f9c79e8d5068494d0a8e53e6f09d6ba0f5f1ae234d7befff1940f348f72a700b",
+    "validation/H_legacy_mean_predictions.csv": "e416361a02dec255cd2fc644dc8c5d7d53847003c39aef25200af70eb41f7316",
+    "validation/H_mean_predictions.csv": "059c660fb2a49918f969de4803c2021ecf322f0d4e93b6978a08804ee428c8ef",
+    "validation/M_123_predictions.csv": "b039594cf736725d2d1acd19f3478ea846410b3acb2039b9772ccca4ea69eacd",
+    "validation/M_2026_predictions.csv": "9f6e82914a9f73ad58f9f3972f342b794e77e2c4d77c0830ef5b7d5fdcf695cb",
+    "validation/M_42_predictions.csv": "8e397cd5a82abe5818b4c94e9876eb30267cae38f10e4bb8ee0ced275340c741",
+    "validation/M_dual_123_predictions.csv": "833d74f653b56539ac325e8d2d017c41dfb4a5a30aebe45bc93a2a442b396fc7",
+    "validation/M_dual_2026_predictions.csv": "c99fb75eec2b4c2922a56ba09f766272211c128f69f7c425e86dd185cc45901a",
+    "validation/M_dual_42_predictions.csv": "0300a475ce545653a8dae307ad166a379b999cd310bd2d933e180844bbc98496",
+    "validation/M_dual_mean_predictions.csv": "cbb85eea7a043a328d112f67e4e00352dd585c2669731fe882afc2c489b9ed1c",
+    "validation/M_large_123_predictions.csv": "e50ab6d9394f3caa1026a3d3f2827542bd3cefe979d564cd1208bce9b410b2a1",
+    "validation/M_large_2026_predictions.csv": "8eb4f26ff870b7ae18556c8226d56a6e125ee777dfc53711a94b8ffee69e3e3e",
+    "validation/M_large_42_predictions.csv": "b9b34c5853e03aeef8d8aff69268e1b52b5a36b830e60712cff70d28d61e54ae",
+    "validation/M_large_mean_predictions.csv": "e099c0e4b738f8984fcd60a7ffc2917a959b0a3eb8d950cc3edb132214666ab5",
+    "validation/M_legacy_123_predictions.csv": "c117f7c6845e48bef6914ef7ba722d51e360b95d6879a5b35f9fdecb8ab616ef",
+    "validation/M_legacy_2026_predictions.csv": "d91a2c1fc6cc6f9851b2d0af5fe4345c0bd2ffaf21a5a0417bcb7c4627bc6ead",
+    "validation/M_legacy_42_predictions.csv": "bdef8d3082666baf91c57c1d421095fd7762e1ba44cfcf75bbc239a12eea6a91",
+    "validation/M_legacy_mean_predictions.csv": "6848d2a27a43104bda4dfa4df4172de1242002796ebe24a24442277323ebe053",
+    "validation/M_mean_predictions.csv": "effc30ef202845fa4d48bd074d958c0ab3d9b5fc68f1c4945426e9bee6628075",
+    "validation/P_123_predictions.csv": "354d0eb3b59322c3626b94cf0f73cbf6612a4dd3f66eb26ce3eaed5467d5c01d",
+    "validation/P_2026_predictions.csv": "f080c46abe05d9eb949b55cdb6320cb433c1eae9d69e8fb6ae348d6384a2ab09",
+    "validation/P_42_predictions.csv": "427a2686cc4d9b1060237613eaf23b877128b46e28e57674fd819cbd6ec8c8a9",
+    "validation/P_dual_123_predictions.csv": "d72e3c329335355df23bef23fb8be09cb6c3b9bb35e056c6890a43a4fe3d86d3",
+    "validation/P_dual_2026_predictions.csv": "b3a7eb14feaab5adfee5944ab8079ff3691a8510305c06594e2fe10aae25ba80",
+    "validation/P_dual_42_predictions.csv": "b56a89c7380204fa92a192a96806313498c0f221df9cbc1c63e490a44c7efb97",
+    "validation/P_dual_mean_predictions.csv": "0c53ea3285bb5f8f044d9de6464f1c3fbb7ce6bd93a079fe515cee02f47ac0fe",
+    "validation/P_large_123_predictions.csv": "24c75c12b76b43ff33333725391e6ac21e8fe9e11e22d333845164cd4826aa1d",
+    "validation/P_large_2026_predictions.csv": "078967123b25d0506b50be8e51ebbc72d95e2103b6c4be529b6e04bf78c6805c",
+    "validation/P_large_42_predictions.csv": "7c3f4ce3fcac5e07df3ea57868ac61c5cf05c936eb8e76ce89a1602d2e91d7d1",
+    "validation/P_large_mean_predictions.csv": "6796a9aabf9bb5eb6475fd8fae0148b5e11a840b7153f3473f5e8eee83e02293",
+    "validation/P_legacy_123_predictions.csv": "d72e3c329335355df23bef23fb8be09cb6c3b9bb35e056c6890a43a4fe3d86d3",
+    "validation/P_legacy_2026_predictions.csv": "ad00aaa0342c1186cc6b7c528a4121c206701f7cd03f9399f6c139c6789aeecd",
+    "validation/P_legacy_42_predictions.csv": "1c372d6dd7061b7d15818e0b4bc3c230ff96da0353b7362e13d63d65a571adeb",
+    "validation/P_legacy_mean_predictions.csv": "1340efdb2fd79b138210b76e7084acf77e8ff2190cbee79eb0995cdd4d7b1ed6",
+    "validation/P_mean_predictions.csv": "43c877239760de27499c9db6090372d5e1b0b6ea95366e3a5ae55fe2fda382c3",
+    "validation/W_123_predictions.csv": "6874265946a724bb7ef2d9d49b687430b04e5cd576568be1812372668eadd800",
+    "validation/W_2026_predictions.csv": "d4f2d29144d98d114557cdc12787a4fe2f2a6fdeb2d3a691ea9a06273fc8027c",
+    "validation/W_42_predictions.csv": "016b7f5ffe704542e16f116f49a9219a7e18abb327c0136aac0c8fbf8d5ae3c0",
+    "validation/W_mean_predictions.csv": "45cf2433c724c0eb4dc5f0acf3cc2ab5de105e41e24b34a18fb6c3af7482a563",
+    "validation_candidates.csv": "313675fae9115a26faab973214fa12b6d17d34eb5c969efa26978ea435190437",
+    "validation_membership.csv": "f98f3ef92f532b54abc8f42e81074179bc09bf8df007979a3a7f7e41e2294ef3",
+    "validation_sensitivity.csv": "463f7ddf69adc80836e24805016926e12deae5645e7efb752f01c19aa6007e6c",
+    "validation_stability.csv": "48041db223a41ce644060d64984efb1930f3909f3744c702af7d12c19190fc89"
+  },
+  "majority": 10,
+  "representatives": {
+    "A": "A_2026",
+    "AplusC": "AplusC_123",
+    "AplusH": "AplusH_2026",
+    "AplusM": "AplusM_123",
+    "AplusP": "AplusP_123",
+    "B": "B_123",
+    "C": "C_123",
+    "C_dual": "C_dual_123",
+    "C_large": "C_large_123",
+    "C_legacy": "C_legacy_123",
+    "CplusH": "CplusH_2026",
+    "CplusM": "CplusM_123",
+    "CplusP": "CplusP_2026",
+    "F": "F_2026",
+    "H": "H_2026",
+    "H_dual": "H_dual_2026",
+    "H_large": "H_large_123",
+    "H_legacy": "H_legacy_2026",
+    "M": "M_123",
+    "M_dual": "M_dual_2026",
+    "M_large": "M_large_123",
+    "M_legacy": "M_legacy_2026",
+    "P": "P_123",
+    "P_dual": "P_dual_2026",
+    "P_large": "P_large_123",
+    "P_legacy": "P_legacy_123",
+    "W": "W_123"
+  },
+  "selected": "P_dual_2026",
+  "shared_seconds": 2.478457500001241,
+  "specs": [
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_42",
+      "seed": 42
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_123",
+      "seed": 123
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "B",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "B",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "B_mean",
+      "seed": 0
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_42",
+      "seed": 42
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_123",
+      "seed": 123
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "F",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "F",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "F_mean",
+      "seed": 0
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_42",
+      "seed": 42
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_123",
+      "seed": 123
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "A_mean",
+      "seed": 0
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_42",
+      "seed": 42
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_123",
+      "seed": 123
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "W",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "W",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "W_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_42",
+      "seed": 42
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_123",
+      "seed": 123
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "C_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "C_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "C_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "C_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_42",
+      "seed": 42
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_123",
+      "seed": 123
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "H_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "H_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "H_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "H_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_42",
+      "seed": 42
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_123",
+      "seed": 123
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "M_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "M_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "M_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "M_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_42",
+      "seed": 42
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_123",
+      "seed": 123
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "P_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "P_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "P_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "P_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_2026",
+      "seed": 2026
+    }
+  ],
+  "views": {
+    "base": [
+      [
+        224,
+        false
+      ]
+    ],
+    "dual": [
+      [
+        224,
+        false
+      ],
+      [
+        224,
+        true
+      ],
+      [
+        384,
+        false
+      ],
+      [
+        384,
+        true
+      ]
+    ],
+    "large": [
+      [
+        384,
+        false
+      ]
+    ]
+  },
+  "winner": {
+    "arm": "P_dual",
+    "members": [
+      [
+        "P",
+        2026,
+        "dual",
+        "dual"
+      ]
+    ],
+    "passes": 4,
+    "run": "P_dual_2026",
+    "seed": 2026
+  }
+}

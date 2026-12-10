@@ -1,0 +1,19 @@
+{
+  "arm": "A",
+  "best": {
+    "base": 0.7134200970481387
+  },
+  "epochs": {
+    "base": 12
+  },
+  "hashes": {
+    "base": "d30fc3337321b24389a9b7a41ff0195799fe57475e14485da97c9a58b4f41d6d"
+  },
+  "monitor": "base",
+  "parameters": 11198571,
+  "seconds": 171.28,
+  "seed": 123,
+  "skipped_steps": 0,
+  "trainable": 11198571,
+  "trained_epochs": 14
+}

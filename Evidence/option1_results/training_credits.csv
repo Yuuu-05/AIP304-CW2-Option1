@@ -1,0 +1,10 @@
+image_id,label,split,url,license
+apple_rust_114.jpg,apple rust,train,http://www.360doc.com/content/21/0823/19/68256263_992311604.shtml,CC-BY-NC
+banana_cordana_leaf_spot_Google_0117.jpg,banana cordana leaf spot,train,https://image.slidesharecdn.com/ajayipm-190808173004/75/MAJOR-INSECT-PESTS-AND-DISEASES-OF-BANANA-6-2048.jpg,CC-BY-NC
+citrus_canker_309.jpg,citrus canker,train,http://mt.sohu.com/a/794303387_121124522,CC-BY-NC
+corn_rust_14.jpg,corn rust,train,http://baijiahao.baidu.com/s?id=1820195364121785371&wfr=spider&for=pc,CC-BY-NC
+potato_late_blight_google_0136.jpg,potato late blight,train,https://i0.wp.com/onvegetables.com/wp-content/uploads/2014/06/spraycoveragedemo.jpg?resize=941%2C537&ssl=1,CC-BY-NC
+soybean_mosaic_Bing_0028.jpg,soybean mosaic,train,https://kjmarathi.b-cdn.net//media/20463/yellow-mozak.jpg,CC-BY-NC
+tomato_leaf_mold_262.jpg,tomato leaf mold,train,http://www.sohu.com/a/258341343_714060,CC-BY-NC
+wheat_head_scab_Baidu_0279.jpg,wheat head scab,train,http://baike.soso.com/v44799258.htm,CC-BY-NC
+zucchini_powdery_mildew_Bing_0281.jpg,zucchini powdery mildew,train,https://media.gerbeaud.net/2021/03/640/feuille-de-courgette-atteinte-par-oidium.jpg,CC-BY-NC

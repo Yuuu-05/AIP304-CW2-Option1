@@ -1,0 +1,22 @@
+{
+  "arm": "P",
+  "best": {
+    "base": 0.7638530317862858,
+    "dual": 0.8071160642227062
+  },
+  "epochs": {
+    "base": 6,
+    "dual": 14
+  },
+  "hashes": {
+    "base": "354162fc36da2426d2c6eefe54d4a64089026419ef3e4c51ddf6c50a41efefd4",
+    "dual": "94986d45f86e245d86bf108575ed9f8478a834df1fdbb647a5731efcbf453248"
+  },
+  "monitor": "dual",
+  "parameters": 27853195,
+  "seconds": 236.0,
+  "seed": 42,
+  "skipped_steps": 0,
+  "trainable": 26618155,
+  "trained_epochs": 14
+}

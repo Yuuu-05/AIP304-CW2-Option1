@@ -1,0 +1,44 @@
+y,class_id,host,label,raw_train,raw_val,raw_test,train,val,test
+0,0,Apple,apple black rot,43,8,12,43,8,12
+1,1,Apple,apple mosaic virus,52,8,13,52,8,13
+2,2,Apple,apple rust,64,12,22,62,12,22
+3,3,Apple,apple scab,115,18,35,113,18,35
+4,4,Banana,banana anthracnose,35,6,9,33,6,9
+5,5,Banana,banana black leaf streak,79,10,25,76,8,24
+6,6,Banana,banana bunchy top,56,9,13,53,7,12
+7,7,Banana,banana cigar end rot,22,2,9,21,2,8
+8,8,Banana,banana cordana leaf spot,19,3,8,18,2,8
+9,9,Banana,banana panama disease,33,6,10,33,6,10
+10,38,Citrus,citrus canker,225,33,65,224,33,64
+11,39,Citrus,citrus greening disease,66,9,18,66,9,18
+12,44,Corn,corn gray leaf spot,49,10,17,49,10,17
+13,45,Corn,corn northern leaf blight,65,9,18,65,9,18
+14,46,Corn,corn rust,84,13,23,84,13,23
+15,47,Corn,corn smut,91,14,26,91,14,26
+16,75,Potato,potato early blight,50,9,9,43,7,9
+17,76,Potato,potato late blight,53,7,18,51,7,18
+18,83,Soybean,soybean bacterial blight,41,6,14,39,5,13
+19,84,Soybean,soybean brown spot,42,3,10,33,3,9
+20,85,Soybean,soybean downy mildew,56,6,14,54,5,13
+21,86,Soybean,soybean frog eye leaf spot,111,13,29,105,12,26
+22,87,Soybean,soybean mosaic,61,11,17,61,10,17
+23,88,Soybean,soybean rust,45,7,14,44,7,14
+24,96,Tomato,tomato bacterial leaf spot,64,9,17,62,8,16
+25,97,Tomato,tomato early blight,103,16,34,97,16,32
+26,98,Tomato,tomato late blight,84,14,19,84,14,19
+27,99,Tomato,tomato leaf mold,71,13,18,71,13,18
+28,100,Tomato,tomato mosaic virus,29,5,9,27,4,8
+29,101,Tomato,tomato septoria leaf spot,66,13,20,62,13,18
+30,102,Tomato,tomato yellow leaf curl virus,43,4,16,41,4,14
+31,103,Wheat,wheat bacterial leaf streak (black chaff),53,11,19,51,10,18
+32,104,Wheat,wheat head scab,161,25,44,146,21,32
+33,105,Wheat,wheat leaf rust,53,7,15,50,6,14
+34,106,Wheat,wheat loose smut,101,15,25,92,13,22
+35,107,Wheat,wheat powdery mildew,119,24,35,117,24,34
+36,108,Wheat,wheat septoria blotch,95,19,28,89,16,17
+37,109,Wheat,wheat stem rust,56,11,22,54,11,18
+38,110,Wheat,wheat stripe rust,160,25,43,152,22,37
+39,111,Zucchini,zucchini bacterial wilt,38,7,12,38,7,11
+40,112,Zucchini,zucchini downy mildew,25,3,5,25,3,5
+41,113,Zucchini,zucchini powdery mildew,90,16,27,85,15,24
+42,114,Zucchini,zucchini yellow mosaic virus,39,6,11,39,6,11

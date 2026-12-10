@@ -1,0 +1,21 @@
+{
+  "exclusions": {
+    "conflicting labels": 70,
+    "exact copy": 131
+  },
+  "file_sha": {
+    "groups": 161,
+    "spanning_splits": 73
+  },
+  "flagged_cross_split": 118,
+  "input_sha": {
+    "groups": 162,
+    "spanning_splits": 73
+  },
+  "linked_test": 63,
+  "rgb_sha": {
+    "groups": 162,
+    "spanning_splits": 73
+  },
+  "unreadable": 0
+}

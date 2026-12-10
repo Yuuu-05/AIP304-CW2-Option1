@@ -1,0 +1,87 @@
+actual,predicted,errors,support,fraction
+wheat bacterial leaf streak (black chaff),wheat septoria blotch,7,18,0.3888888888888889
+corn gray leaf spot,corn northern leaf blight,4,17,0.23529411764705882
+tomato bacterial leaf spot,tomato septoria leaf spot,4,16,0.25
+tomato yellow leaf curl virus,tomato mosaic virus,4,14,0.2857142857142857
+apple black rot,apple scab,3,12,0.25
+apple scab,apple black rot,3,35,0.08571428571428572
+potato early blight,tomato early blight,3,9,0.3333333333333333
+tomato septoria leaf spot,tomato bacterial leaf spot,3,18,0.16666666666666666
+tomato septoria leaf spot,tomato early blight,3,18,0.16666666666666666
+wheat bacterial leaf streak (black chaff),wheat head scab,3,18,0.16666666666666666
+wheat leaf rust,wheat stripe rust,3,14,0.21428571428571427
+apple black rot,tomato late blight,2,12,0.16666666666666666
+apple rust,apple black rot,2,22,0.09090909090909091
+apple rust,apple scab,2,22,0.09090909090909091
+apple scab,apple rust,2,35,0.05714285714285714
+apple scab,citrus canker,2,35,0.05714285714285714
+corn gray leaf spot,corn rust,2,17,0.11764705882352941
+soybean mosaic,soybean downy mildew,2,17,0.11764705882352941
+soybean rust,soybean bacterial blight,2,14,0.14285714285714285
+tomato bacterial leaf spot,tomato late blight,2,16,0.125
+tomato early blight,tomato late blight,2,32,0.0625
+tomato leaf mold,tomato late blight,2,18,0.1111111111111111
+tomato mosaic virus,tomato yellow leaf curl virus,2,8,0.25
+wheat septoria blotch,corn rust,2,17,0.11764705882352941
+wheat stripe rust,wheat leaf rust,2,37,0.05405405405405406
+zucchini bacterial wilt,tomato mosaic virus,2,11,0.18181818181818182
+apple mosaic virus,tomato septoria leaf spot,1,13,0.07692307692307693
+apple scab,tomato early blight,1,35,0.02857142857142857
+banana bunchy top,banana panama disease,1,12,0.08333333333333333
+banana cigar end rot,banana anthracnose,1,8,0.125
+banana panama disease,banana bunchy top,1,10,0.1
+citrus greening disease,citrus canker,1,18,0.05555555555555555
+corn northern leaf blight,corn gray leaf spot,1,18,0.05555555555555555
+corn rust,corn northern leaf blight,1,23,0.043478260869565216
+corn rust,wheat leaf rust,1,23,0.043478260869565216
+potato early blight,soybean mosaic,1,9,0.1111111111111111
+potato late blight,tomato late blight,1,18,0.05555555555555555
+soybean bacterial blight,corn rust,1,13,0.07692307692307693
+soybean bacterial blight,soybean brown spot,1,13,0.07692307692307693
+soybean bacterial blight,soybean downy mildew,1,13,0.07692307692307693
+soybean brown spot,soybean rust,1,9,0.1111111111111111
+soybean brown spot,tomato early blight,1,9,0.1111111111111111
+soybean downy mildew,soybean bacterial blight,1,13,0.07692307692307693
+soybean downy mildew,soybean frog eye leaf spot,1,13,0.07692307692307693
+soybean downy mildew,tomato leaf mold,1,13,0.07692307692307693
+soybean frog eye leaf spot,apple black rot,1,26,0.038461538461538464
+soybean frog eye leaf spot,soybean rust,1,26,0.038461538461538464
+soybean mosaic,apple mosaic virus,1,17,0.058823529411764705
+soybean mosaic,soybean rust,1,17,0.058823529411764705
+soybean mosaic,tomato yellow leaf curl virus,1,17,0.058823529411764705
+soybean rust,citrus canker,1,14,0.07142857142857142
+soybean rust,tomato bacterial leaf spot,1,14,0.07142857142857142
+tomato bacterial leaf spot,apple scab,1,16,0.0625
+tomato bacterial leaf spot,potato early blight,1,16,0.0625
+tomato bacterial leaf spot,soybean brown spot,1,16,0.0625
+tomato early blight,potato early blight,1,32,0.03125
+tomato early blight,tomato bacterial leaf spot,1,32,0.03125
+tomato early blight,tomato leaf mold,1,32,0.03125
+tomato early blight,tomato septoria leaf spot,1,32,0.03125
+tomato late blight,potato late blight,1,19,0.05263157894736842
+tomato mosaic virus,citrus greening disease,1,8,0.125
+tomato mosaic virus,tomato early blight,1,8,0.125
+tomato mosaic virus,zucchini yellow mosaic virus,1,8,0.125
+tomato septoria leaf spot,soybean frog eye leaf spot,1,18,0.05555555555555555
+tomato yellow leaf curl virus,zucchini bacterial wilt,1,14,0.07142857142857142
+wheat bacterial leaf streak (black chaff),wheat loose smut,1,18,0.05555555555555555
+wheat bacterial leaf streak (black chaff),wheat powdery mildew,1,18,0.05555555555555555
+wheat bacterial leaf streak (black chaff),wheat stripe rust,1,18,0.05555555555555555
+wheat leaf rust,corn rust,1,14,0.07142857142857142
+wheat leaf rust,wheat stem rust,1,14,0.07142857142857142
+wheat loose smut,wheat head scab,1,22,0.045454545454545456
+wheat loose smut,wheat powdery mildew,1,22,0.045454545454545456
+wheat powdery mildew,wheat bacterial leaf streak (black chaff),1,34,0.029411764705882353
+wheat septoria blotch,wheat bacterial leaf streak (black chaff),1,17,0.058823529411764705
+wheat septoria blotch,wheat powdery mildew,1,17,0.058823529411764705
+wheat septoria blotch,wheat stripe rust,1,17,0.058823529411764705
+wheat stem rust,wheat bacterial leaf streak (black chaff),1,18,0.05555555555555555
+wheat stem rust,wheat loose smut,1,18,0.05555555555555555
+wheat stripe rust,wheat bacterial leaf streak (black chaff),1,37,0.02702702702702703
+zucchini bacterial wilt,soybean downy mildew,1,11,0.09090909090909091
+zucchini bacterial wilt,tomato late blight,1,11,0.09090909090909091
+zucchini downy mildew,zucchini yellow mosaic virus,1,5,0.2
+zucchini powdery mildew,apple mosaic virus,1,24,0.041666666666666664
+zucchini powdery mildew,wheat powdery mildew,1,24,0.041666666666666664
+zucchini yellow mosaic virus,tomato mosaic virus,1,11,0.09090909090909091
+zucchini yellow mosaic virus,zucchini powdery mildew,1,11,0.09090909090909091

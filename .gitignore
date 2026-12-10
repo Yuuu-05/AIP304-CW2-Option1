@@ -1,0 +1,11 @@
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+cw2_data/
+recovery/
+*.pt
+*.pth
+*.npz
+*.zip

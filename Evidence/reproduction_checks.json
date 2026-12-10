@@ -1,0 +1,145 @@
+{
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "errors": 0,
+  "outputs": {
+    "text/html": 27,
+    "text/plain": 48,
+    "image/png": 11,
+    "text/markdown": 10,
+    "image/jpeg": 1
+  },
+  "pixel_matches": 10,
+  "original_artifacts_unchanged": true,
+  "same_manifest_as_previous_run": true,
+  "intermediate_weights": "Verified during execution. Only the selected predictor is in the portable archive.",
+  "hashes": {
+    "Send/AIP304_CW2_Option1_Generalisation.ipynb": "a00d552ada51a86d2619689bc0c008e369fe23ee02c03fb8ab7211020167b465",
+    "Evidence/Executed.ipynb": "fca59ff92fdd4b0dfb7e923e1d8c433238ace87e063bb923e9961bd05ac39cd1",
+    "Evidence/option1_final.pt": "81bbb41535881a3172fbe6459545d3ff32e16f5f3efe62d9e29a1673c837eeda",
+    "Evidence/option1_evidence.zip": "f5d1411557898fabe30c5ec4a3fec010e768a43489b8569ad82b41615c146cbb"
+  },
+  "local": {
+    "candidates": 101,
+    "class_rows": 4386,
+    "colab_module": false,
+    "correct": 676,
+    "elapsed_seconds": 6541.2,
+    "end_utc": "2026-12-10T13:37:12.746375+00:00",
+    "environment": {
+      "cuda": "12.8",
+      "cudnn": 90701,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "evaluation": "FP32",
+      "ipython": "9.18.1",
+      "matplotlib": "3.10.0",
+      "numpy": "2.5.4",
+      "pandas": "2.2.3",
+      "pillow": "13.0.0",
+      "python": "3.13.2",
+      "scipy": "1.18.1",
+      "sklearn": "1.10.0",
+      "system": "Windows",
+      "threads": 4,
+      "torch": "2.7.1+cu128",
+      "torchvision": "0.22.1+cu128",
+      "train_precision": "torch.float16 autocast"
+    },
+    "epochs": 322,
+    "epochs_saved": 14,
+    "evaluated": 102,
+    "figures": {
+      "cases": [
+        1695,
+        1526
+      ],
+      "class_frequency": [
+        1999,
+        1999
+      ],
+      "confusion_P_dual_2026": [
+        2493,
+        1889
+      ],
+      "learning_curves_1": [
+        2659,
+        1042
+      ],
+      "learning_curves_2": [
+        2659,
+        1042
+      ],
+      "main_effects": [
+        1669,
+        1028
+      ],
+      "policies": [
+        1834,
+        1552
+      ],
+      "regularisation": [
+        1999,
+        1038
+      ],
+      "reliability": [
+        1042,
+        893
+      ],
+      "training_examples": [
+        1472,
+        1504
+      ]
+    },
+    "fits": 24,
+    "freeze_sha256": "d52be6a412e562499bd6be3c411c455bb7fab5f576d943e8c589d8b463abe06b",
+    "manifest_sha256": "9a81052c93f5c11e8b62c44fc494eae85d0d2b4301c2fa328c122d943dfe09aa",
+    "max_replay_difference": 9.715271511334667e-06,
+    "metrics": {
+      "accuracy": 0.8387096774193549,
+      "balanced_accuracy": 0.8045722028093124,
+      "macro_f1": 0.8084828991197562
+    },
+    "model_sha256": "81bbb41535881a3172fbe6459545d3ff32e16f5f3efe62d9e29a1673c837eeda",
+    "prior_project_files": [],
+    "public_inputs": {
+      "convnext_tiny-983f1562.pth": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+      "plantseg.zip": "cbdfb273eb26fea93fda52bbfe4766cc31881feb3a1202b13e4d85e8a4c0bcfa",
+      "resnet18-f37072fd.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+    },
+    "restored_fits": 0,
+    "scipy": "1.18.1",
+    "selected": "P_dual_2026",
+    "sklearn": "1.10.0",
+    "start_utc": "2026-12-10T11:48:11.497309+00:00",
+    "test_size": 806,
+    "validation_f1": 0.8242362659009937
+  }
+}

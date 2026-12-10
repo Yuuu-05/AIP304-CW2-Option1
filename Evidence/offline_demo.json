@@ -1,0 +1,28 @@
+{
+  "cells": 28,
+  "device": "CPU",
+  "network": "blocked in the notebook process",
+  "examples": 3,
+  "top1_matches": 3,
+  "largest_probability_difference": 4.235477829966916e-05,
+  "environment": {
+    "python": "3.13.2",
+    "system": "Windows",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "matplotlib": "3.10.0",
+    "cuda": "12.8",
+    "cudnn": 90701,
+    "threads": 4,
+    "device": "CPU",
+    "train_precision": "FP32",
+    "evaluation": "FP32",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "ipython": "9.18.1"
+  },
+  "selected": "P_dual_2026"
+}

@@ -1,0 +1,2024 @@
+{
+  "archive_sha256": "cbdfb273eb26fea93fda52bbfe4766cc31881feb3a1202b13e4d85e8a4c0bcfa",
+  "arms": {
+    "A": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "B": {
+      "aug": "none",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 1,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "C": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "F": {
+      "aug": "none",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "H": {
+      "aug": "horizontal",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "M": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.2,
+      "mix_p": 0.5,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "P": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.3,
+      "erase": 0.0,
+      "family": "convnext",
+      "freeze": 4,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": false
+    },
+    "W": {
+      "aug": "full",
+      "decay": 0.01,
+      "dropout": 0.0,
+      "erase": 0.0,
+      "family": "resnet",
+      "freeze": 0,
+      "mix": 0.0,
+      "mix_p": 0.0,
+      "size": 224,
+      "stage_ratio": 1.0,
+      "weighted": true
+    }
+  },
+  "batch": 64,
+  "budget": "extended",
+  "calibration": "Use one positive temperature if five-fold validation NLL improves. The class decision always uses raw logits.",
+  "choice": "Earliest maximum validation macro-F1 for each epoch rule. Rank predictors by validation macro-F1, then fewer views, then listed order.",
+  "convnext_lr": 5e-05,
+  "decay": 0.01,
+  "environment": {
+    "cuda": "12.8",
+    "cudnn": 90701,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "evaluation": "FP32",
+    "ipython": "9.18.1",
+    "matplotlib": "3.10.0",
+    "numpy": "2.5.4",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "python": "3.13.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "system": "Windows",
+    "threads": 4,
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "train_precision": "torch.float16 autocast"
+  },
+  "epochs": 14,
+  "head_lr": 0.002,
+  "intervals": "2000 stratified paired image draws, seed 304",
+  "labels": [
+    "apple black rot",
+    "apple mosaic virus",
+    "apple rust",
+    "apple scab",
+    "banana anthracnose",
+    "banana black leaf streak",
+    "banana bunchy top",
+    "banana cigar end rot",
+    "banana cordana leaf spot",
+    "banana panama disease",
+    "citrus canker",
+    "citrus greening disease",
+    "corn gray leaf spot",
+    "corn northern leaf blight",
+    "corn rust",
+    "corn smut",
+    "potato early blight",
+    "potato late blight",
+    "soybean bacterial blight",
+    "soybean brown spot",
+    "soybean downy mildew",
+    "soybean frog eye leaf spot",
+    "soybean mosaic",
+    "soybean rust",
+    "tomato bacterial leaf spot",
+    "tomato early blight",
+    "tomato late blight",
+    "tomato leaf mold",
+    "tomato mosaic virus",
+    "tomato septoria leaf spot",
+    "tomato yellow leaf curl virus",
+    "wheat bacterial leaf streak (black chaff)",
+    "wheat head scab",
+    "wheat leaf rust",
+    "wheat loose smut",
+    "wheat powdery mildew",
+    "wheat septoria blotch",
+    "wheat stem rust",
+    "wheat stripe rust",
+    "zucchini bacterial wilt",
+    "zucchini downy mildew",
+    "zucchini powdery mildew",
+    "zucchini yellow mosaic virus"
+  ],
+  "majority": 10,
+  "manifest_sha256": "9a81052c93f5c11e8b62c44fc494eae85d0d2b4301c2fa328c122d943dfe09aa",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "min_epochs": 9,
+  "optimiser": "AdamW with cosine decay",
+  "patience": 4,
+  "resnet_lr": 0.0003,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "sensitivity": "Difference hash within four bits, identical nonempty URL, combined components, unseen hostname and validation band masking.",
+  "specs": [
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_42",
+      "seed": 42
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_123",
+      "seed": 123
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "B_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "B",
+      "members": [
+        [
+          "B",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "B",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "B",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "B_mean",
+      "seed": 0
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_42",
+      "seed": 42
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_123",
+      "seed": 123
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "F_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "F",
+      "members": [
+        [
+          "F",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "F",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "F",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "F_mean",
+      "seed": 0
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_42",
+      "seed": 42
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_123",
+      "seed": 123
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "A_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "A",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "A_mean",
+      "seed": 0
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_42",
+      "seed": 42
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_123",
+      "seed": 123
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "W_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "W",
+      "members": [
+        [
+          "W",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "W",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "W",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "W_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_42",
+      "seed": 42
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_123",
+      "seed": 123
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "C_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "C_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_large",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "C_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_legacy",
+      "members": [
+        [
+          "C",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "C",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "C",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "C_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "C_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "C_dual",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "C_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_42",
+      "seed": 42
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_123",
+      "seed": 123
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "H_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "H_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_large",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "H_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_legacy",
+      "members": [
+        [
+          "H",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "H_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "H_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "H_dual",
+      "members": [
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "H_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_42",
+      "seed": 42
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_123",
+      "seed": 123
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "M_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "M_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_large",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "M_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_legacy",
+      "members": [
+        [
+          "M",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "M_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "M_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "M_dual",
+      "members": [
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "M_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_42",
+      "seed": 42
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_123",
+      "seed": 123
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "base"
+        ]
+      ],
+      "passes": 3,
+      "run": "P_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 1,
+      "run": "P_large_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_large",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "large"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "large"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "large"
+        ]
+      ],
+      "passes": 3,
+      "run": "P_large_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          123,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_legacy_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_legacy",
+      "members": [
+        [
+          "P",
+          42,
+          "base",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "base",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "base",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "P_legacy_mean",
+      "seed": 0
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_42",
+      "seed": 42
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_123",
+      "seed": 123
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 4,
+      "run": "P_dual_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "P_dual",
+      "members": [
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 12,
+      "run": "P_dual_mean",
+      "seed": 0
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusC",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusC_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusH",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusH_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusH",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "H",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusH_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusM",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusM_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusM",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "M",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusM_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          42,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_42",
+      "seed": 42
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          42,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          42,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_42",
+      "seed": 42
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          123,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_123",
+      "seed": 123
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          123,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          123,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_123",
+      "seed": 123
+    },
+    {
+      "arm": "AplusP",
+      "members": [
+        [
+          "A",
+          2026,
+          "base",
+          "base"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 5,
+      "run": "AplusP_2026",
+      "seed": 2026
+    },
+    {
+      "arm": "CplusP",
+      "members": [
+        [
+          "C",
+          2026,
+          "dual",
+          "dual"
+        ],
+        [
+          "P",
+          2026,
+          "dual",
+          "dual"
+        ]
+      ],
+      "passes": 8,
+      "run": "CplusP_2026",
+      "seed": 2026
+    }
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "stopping": "Stop after patience consecutive epochs without a strict improvement in validation macro-F1, subject to the minimum and cap. Monitor dual for ConvNeXt and base for ResNet.",
+  "version": 2,
+  "views": {
+    "base": [
+      [
+        224,
+        false
+      ]
+    ],
+    "dual": [
+      [
+        224,
+        false
+      ],
+      [
+        224,
+        true
+      ],
+      [
+        384,
+        false
+      ],
+      [
+        384,
+        true
+      ]
+    ],
+    "large": [
+      [
+        384,
+        false
+      ]
+    ]
+  },
+  "weights": {
+    "ConvNeXt_Tiny_Weights.IMAGENET1K_V1": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+    "ResNet18_Weights.IMAGENET1K_V1": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  }
+}
