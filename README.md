@@ -2,7 +2,15 @@
 
 Classify one RGB photograph into one of 43 host–disease classes across nine plant hosts. The notebook trains and evaluates PyTorch CNNs using the official [PlantSeg v7](https://doi.org/10.5281/zenodo.17719108) partitions.
 
-## Run in Google Colab
+## Final team files
+
+- [Submission notebook with saved outputs](Submission/AIP304_CW2_Option1_Generalisation.ipynb)
+- [Five-page report](Submission/AIP304_CW2_Option1_Report.pdf) and [editable Overleaf project](Submission/AIP304_CW2_Option1_Overleaf.zip)
+- [Demo checkpoint](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_final.pt) and [full experimental evidence](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_evidence.zip) from the run used in the report
+
+For the video, open a copy of the submission notebook, place the downloaded checkpoint beside it, set `MODE = "demo"` and run all cells. The saved submission notebook uses full mode. Both team members can use the same checkpoint and examples. For a full reproduction of the report figures, run the submission notebook in a fresh GPU session.
+
+## Original training run in Google Colab
 
 1. Download the [clean notebook](Send/AIP304_CW2_Option1_Generalisation.ipynb) using **Download raw file**. In Colab, choose **File → Upload notebook**.
 2. Select a GPU runtime. Keep `MODE = "full"` and `BUDGET = "extended"`. Choose **Runtime → Run all**.
