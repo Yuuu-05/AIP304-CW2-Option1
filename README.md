@@ -2,15 +2,15 @@
 
 Classify one RGB photograph into one of 43 host–disease classes across nine plant hosts. The notebook trains and evaluates PyTorch CNNs using the official [PlantSeg v7](https://doi.org/10.5281/zenodo.17719108) partitions.
 
-## Final team files
+## Project files
 
 - [Submission notebook with saved outputs](Submission/AIP304_CW2_Option1_Generalisation.ipynb)
 - [Five-page report](Submission/AIP304_CW2_Option1_Report.pdf) and [editable Overleaf project](Submission/AIP304_CW2_Option1_Overleaf.zip)
 - [Demo checkpoint](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_final.pt) and [full experimental evidence](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_evidence.zip) from the run used in the report
 
-For the video, open a copy of the submission notebook, place the downloaded checkpoint beside it, set `MODE = "demo"` and run all cells. The saved submission notebook uses full mode. Both team members can use the same checkpoint and examples. For a full reproduction of the report figures, run the submission notebook in a fresh GPU session.
+The submission notebook includes the saved results. The clean notebook contains the same code and Markdown with outputs cleared. A full run exports all five report tables and the figures.
 
-## Original training run in Google Colab
+## Full experiment in Google Colab
 
 1. Download the [clean notebook](Send/AIP304_CW2_Option1_Generalisation.ipynb) using **Download raw file**. In Colab, choose **File → Upload notebook**.
 2. Select a GPU runtime. Keep `MODE = "full"` and `BUDGET = "extended"`. Choose **Runtime → Run all**.
@@ -27,7 +27,7 @@ Temporary Colab storage can disappear. For recovery across sessions, set `RECOVE
 - [Reproduction checks](Evidence/reproduction_checks.json) and [offline inference check](Evidence/offline_demo.json)
 - [Model and complete results archive](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/tag/v1.0)
 
-The saved run started in an empty local project directory on an RTX 4060 Laptop GPU. It completed 24 fits across three seeds, with 322 epochs in total. The notebook selected a ConvNeXt-Tiny with 30% classifier dropout at epoch 11 using validation macro-F1. It averages logits from four views of the same photograph. Hardware and package versions can affect close rankings. Retain the selection made before test evaluation in each run.
+The saved run started in an empty local project directory on an RTX 4060 Laptop GPU. It completed 24 fits across three seeds, with 322 epochs in total. The notebook selected a ConvNeXt-Tiny with 30% classifier dropout at epoch 11 using validation macro-F1. It averages logits from four views of the same photograph.
 
 | Partition | Images | Macro-F1 | Top-1 accuracy | Balanced accuracy |
 | --- | ---: | ---: | ---: | ---: |
@@ -39,6 +39,6 @@ The training and validation scores use the same inference views. The 16.54 perce
 
 ## Run the short demo
 
-Download [option1_final.pt](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_final.pt) while signed in. Place the file in the notebook working directory, set `MODE = "demo"` and run all cells. The demo works on CPU with the notebook dependencies installed. Use a bundled example or set `IMAGE_PATH` to a photograph.
+Set `MODE = "demo"` and run all cells. The notebook downloads [option1_final.pt](https://github.com/Yuuu-05/AIP304-CW2-Option1/releases/download/v1.0/option1_final.pt) and checks its SHA-256 hash. For offline use, place the checkpoint in the working directory or set `MODEL_PATH`. Section 12 runs on CPU with a bundled example or a photograph supplied through `IMAGE_PATH`.
 
 The [release notes](RELEASE.md) list the SHA-256 checksums. The [image manifest](Evidence/option1_results/manifest.csv) records original sources, licences, split assignments and exclusions. Respect the individual image licences when sharing figures.
